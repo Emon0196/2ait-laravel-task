@@ -59,7 +59,7 @@ Composer
 
 Node.js & npm
 
-A database (e.g., MySQL, PostgreSQL, SQLite)
+A MySQL database
 
 Clone the repository.
 
